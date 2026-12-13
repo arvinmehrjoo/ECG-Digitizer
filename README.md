@@ -1,4 +1,5 @@
 # ECG Digitizer V1
+![ECG Digitizer AI Cardiac Analysis](./ecg-digitizer-ai-analysis.png)
 
 
 An independent research and engineering project focused on transforming standard 12-lead electrocardiogram (ECG) images into structured digital signals using computer vision and advanced image processing techniques.
