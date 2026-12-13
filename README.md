@@ -1,5 +1,5 @@
 # ECG Digitizer V1
-![ECG Digitizer AI Cardiac Analysis](./ecg-digitizer-ai-analysis.png)
+![ECG Digitizer AI Cardiac Analysis](https://raw.githubusercontent.com/arvinmehrjoo/ECG-Digitizer/main/ecg-digitizer-ai-analysis.png)
 ### AI-Powered ECG Image-to-Signal Reconstruction
 
 An independent research and engineering project focused on transforming standard 12-lead electrocardiogram (ECG) images into structured digital signals using computer vision and advanced image processing techniques.
