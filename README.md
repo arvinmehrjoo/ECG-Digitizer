@@ -67,3 +67,10 @@ GitHub: [arvinmehrjoo](https://github.com/arvinmehrjoo)
 ## Disclaimer
 
 This project is intended for research and engineering purposes. It is not a clinically validated diagnostic device and does not replace professional medical interpretation.
+---
+
+## Experimental Platform Demo
+
+Explore the visual previews of the experimental ECG Digitizer web platform.
+
+[View Platform Demo Gallery](./assets/website-concept/README.md)
